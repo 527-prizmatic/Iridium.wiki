@@ -13,9 +13,7 @@ The engine also provides alternative implementations for certain SFML features. 
 
 **IMPORTANT: As of writing (September 2026), Iridium is an in-development project and is not yet ready for production usage. Suggestions, contributions and feedback are welcome.**
 
-***
-
-## First Steps
+# First Steps
 
 The following guides will help you get started with using Iridium in your project.
 
