@@ -45,3 +45,6 @@ obj.setPosition(ir::Vector { 100.f, 100.f }) ///< Sets a few properties
 obj.render(*context_->vertexRenderer);
 ```
 <img width="1280" alt="Result of the above code" src="https://github.com/user-attachments/assets/21d10d62-7d56-4fa5-b9e5-545e884a9371" />
+
+# Further reading
+- [VMF models](https://github.com/527-prizmatic/Iridium/wiki/VMF-models)
