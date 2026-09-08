@@ -25,7 +25,7 @@ public:
         renderer.reset(sf::PrimitiveType::LineStrip);
 
         /// Add points to renderer buffer
-        renderer.addPoint(position_ + ir::Vector { -50.f, 0.f }, color_); /// position_ and color_ are native ir::render::Shape properties
+        renderer.addPoint(position_ + ir::Vector { -50.f, 0.f }, color_); ///< position_ and color_ are native ir::render::Shape properties
         renderer.addPoint(position_ + ir::Vector { 0.f, 50.f }, color_);
         renderer.addPoint(position_ + ir::Vector { 50.f, 0.f }, color_);
         renderer.addPoint(position_ + ir::Vector { 0.f, -50.f }, color_);
@@ -40,8 +40,8 @@ public:
 Then, drawing an instance of `MyDrawable` is as simple as doing this in your state machine:
 ```c++
 MyDrawable obj;
-obj.setPosition(ir::Vector { 100.f, 100.f }) /// Sets a few properties
-   .setColor(sf::Color::Cyan); /// Method cascading is available for ir::render::Shape mutators
+obj.setPosition(ir::Vector { 100.f, 100.f }) ///< Sets a few properties
+   .setColor(sf::Color::Cyan); ///< Method cascading is available for ir::render::Shape mutators
 obj.render(*context_->vertexRenderer);
 ```
 <img width="1280" alt="Result of the above code" src="https://github.com/user-attachments/assets/21d10d62-7d56-4fa5-b9e5-545e884a9371" />
