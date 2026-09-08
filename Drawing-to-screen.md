@@ -44,4 +44,4 @@ obj.setPosition(ir::Vector { 100.f, 100.f }) /// Sets a few properties
    .setColor(sf::Color::Cyan); /// Method cascading is available for ir::render::Shape mutators
 obj.render(*context_->vertexRenderer);
 ```
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/21d10d62-7d56-4fa5-b9e5-545e884a9371" />
+<img width="1280" alt="Result of the above code" src="https://github.com/user-attachments/assets/21d10d62-7d56-4fa5-b9e5-545e884a9371" />
