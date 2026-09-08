@@ -15,7 +15,7 @@ The engine also provides alternative implementations for certain SFML features. 
 
 # First Steps
 
-The following guides will help you get started with using Iridium in your project.
+The following guides will help you get started with using Iridium in your project. I am writing them assuming you already know C++; they will not teach you programming.
 
 ### Setup
 
@@ -23,4 +23,4 @@ _Work in progress_
 
 ### Tutorials
 
-_Work in progress_
+- [The state machine](https://github.com/527-prizmatic/Iridium/wiki/The-state-machine)
