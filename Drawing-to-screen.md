@@ -1,5 +1,5 @@
 # Vertex renderer
-Iridium's drawing engine is the `ir::render::VertexRenderer` subsystem. It allows you to draw anything, from simple rectangles to complex vector art, using nothing but vector coordinates.
+Iridium's drawing engine is the `ir::render::VertexRenderer` subsystem. It allows you to draw detailed vector art using nothing but screen coordinates.
 
 At its core, the vertex renderer is a simple abstraction of `sf::VertexArray` which hides all transformation utilities, letting users compute vertex placement themselves in their drawable classes.
 
