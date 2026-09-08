@@ -5,11 +5,11 @@ Serving as the interface between the engine and your project, Iridium's state ma
 ```c++
 class MyState: public ir::StateBase<MyState> {
 public:
-    void onInitialize(); // Runs once upon entering state
-    void onReceiveEvent(const sf::Event& event); // Runs every frame, once for each polled sf::Event (see SFML documentation)
-    void onUpdate(); // Runs every frame once after onReceiveEvent
-    void onRender(); // Runs every frame once after onUpdate
-    void onEnd(); // Runs once upon exiting state
+    void onInitialize() {} // Runs once upon entering state
+    void onReceiveEvent(const sf::Event& event) {} // Runs every frame, once for each polled sf::Event (see SFML documentation)
+    void onUpdate() {} // Runs every frame once after onReceiveEvent
+    void onRender() {} // Runs every frame once after onUpdate
+    void onEnd() {} // Runs once upon exiting state
 private:
     // Declare objects and subsystems here
 };
@@ -28,7 +28,7 @@ This structure, accessible from every game state, contains pointers to Iridium's
 * **`mouseInput`** — Instance of `ir::input::Mouse`. Reads mouse input, such as button clicks and window-relative cursor position.
 * **`vertexRenderer`** — Instance of `ir::render::VertexRenderer`. Enables vector rendering. All rendering functions should go through this.
 * **`assetManager`** — Instance of `ir::AssetManager`. Takes care of all your resource needs, be it textures or sounds (future versions will also let it handle VMFs).
-* **`soundManager`** — Instance of `ir::soundManager`. used to play sounds and music.
+* **`soundManager`** — Instance of `ir::soundManager`. Used to play sounds and music.
 
 # Example
 
