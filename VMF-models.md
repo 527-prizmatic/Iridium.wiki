@@ -44,8 +44,6 @@ Because .vmf files are raw binary data, editing them by hand would be far too te
 
 <img width="1280" alt="VMF editor GUI" src="https://github.com/user-attachments/assets/4e99cc73-f93d-4bf8-9ff5-1abd47ca2114" />
 
-###### (The editor itself is entirely coded with Iridium, also serving to demonstrate the engine's capabilities.)
-
 1. The title bar contains tools for saving and loading .vmf files. The editor works in the `resources\models` folder, meaning no file moving required.
 1. The color picker uses RGBA sliders. To the right appear the ten most recently used colors; click on them to reuse them.
 1. The tool bar contains, for now, the three basic OpenGL primitive types: point, line, triangle. Future versions of the editor will come with additional tools for quickly placing more complex shapes.
