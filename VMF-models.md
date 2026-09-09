@@ -47,4 +47,4 @@ Because .vmf files are raw binary data, editing them by hand would be far too te
 1. The title bar contains tools for saving and loading .vmf files. The editor works in the `resources\models` folder, meaning no file moving required.
 1. The color picker uses RGBA sliders. To the right appear the ten most recently used colors; click on them to reuse them.
 1. The tool bar contains, for now, the three basic OpenGL primitive types: point, line, triangle. Future versions of the editor will come with additional tools for quickly placing more complex shapes.
-1. The drawing area. VMF files are drawn on a pixel grid. A scale of 1 in a `ir::render::ModelRenderer` means that one unit on the editor's pixel grid corresponds to one screen pixel.
+1. The drawing area. VMF models are drawn on a pixel grid. A scale of 1 in a `ir::render::ModelRenderer` means that one unit on the editor's pixel grid corresponds to one screen pixel.
