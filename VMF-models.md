@@ -40,7 +40,7 @@ private:
 
 # The VMF editor
 
-Because .vmf files are raw binary data, editing them by hand would be far too tedious. Instead, Iridium comes with a graphical editor for creating and editing VMF models.
+Because .vmf files are raw binary data, editing them by hand would be far too tedious. Instead, Iridium comes with a graphical editor for creating VMF models.
 
 <img width="1280" alt="VMF editor GUI" src="https://github.com/user-attachments/assets/4e99cc73-f93d-4bf8-9ff5-1abd47ca2114" />
 
