@@ -25,3 +25,4 @@ _Work in progress_
 
 - [The state machine](https://github.com/527-prizmatic/Iridium/wiki/The-state-machine)
 - [Drawing to screen](https://github.com/527-prizmatic/Iridium/wiki/Drawing-to-screen)
+- [VMF models](https://github.com/527-prizmatic/Iridium/wiki/VMF-models)
