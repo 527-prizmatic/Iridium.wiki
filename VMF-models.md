@@ -42,7 +42,7 @@ private:
 
 Because .vmf files are raw binary data, editing them by hand would be far too tedious. Instead, Iridium comes with a graphical editor for creating and editing VMF models.
 
-<img width="1280" height="720" alt="VMF editor GUI" src="https://github.com/user-attachments/assets/4e99cc73-f93d-4bf8-9ff5-1abd47ca2114" />
+<img width="1280" alt="VMF editor GUI" src="https://github.com/user-attachments/assets/4e99cc73-f93d-4bf8-9ff5-1abd47ca2114" />
 
 1. The title bar contains tools for saving and loading .vmf files. The editor works in the `resources\models` folder, meaning no file moving required.
 1. The color picker uses RGBA sliders. To the right appear the ten most recently used colors; click on them to reuse them.
