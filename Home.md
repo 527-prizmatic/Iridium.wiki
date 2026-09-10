@@ -19,7 +19,7 @@ The following guides will help you get started with using Iridium in your projec
 
 ### Setup
 
-_Work in progress_
+- [Starting a new project](https://github.com/527-prizmatic/Iridium/wiki/Starting-a-new-project)
 
 ### Tutorials
 
