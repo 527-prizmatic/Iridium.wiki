@@ -2,7 +2,7 @@
 
 Iridium uses CMake 3.15 or higher. You can download CMake [here](https://cmake.org/download/).
 
-It was coded using the toolchain MinGW-w64 15.2.0. You can download MinGW [here](https://github.com/niXman/mingw-builds-binaries/releases), or directly use GCC, which you can download [here](https://gcc.gnu.org/).
+Development and testing are done using the toolchain MinGW-w64 15.2.0. You can download MinGW [here](https://github.com/niXman/mingw-builds-binaries/releases), or directly use GCC, which you can download [here](https://gcc.gnu.org/).
 
 # Project Structure
 
